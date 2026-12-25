@@ -69,7 +69,7 @@ function controle() {
   const melding = MELDING[s.melding], een = gemeten && s.panden.length === 1 && s.panden[0].adressen === 1;
   return `${s.adres ? `<p class="hulp-adres">${esc(s.adres)}${s.panden.length > 1 ? ` <span>en ${s.panden.length - 1} ander${s.panden.length > 2 ? 'e panden' : ' pand'}</span>` : ''}</p>` : ''}
   ${melding ? `<div class="melding"><p>${melding}</p>${s.melding === 'dienst' && s.start?.id ? '<button type="button" class="knop licht" data-doe="opnieuw">Probeer opnieuw</button>' : ''}</div>` : ''}
-  <p>${gemeten ? 'Dit is gemeten. Klopt een getal niet, pas het dan aan.' : 'Vul in wat u weet. Meet de gevel per kant: breedte maal hoogte. Wat er niet is, laat u leeg.'}</p>
+  <p>${gemeten ? (s.melding === 'twijfel' ? 'Pas aan wat niet klopt. Meet de gevel per kant: breedte maal hoogte.' : 'Dit is gemeten. Klopt een getal niet, pas het dan aan.') : 'Vul in wat u weet. Meet de gevel per kant: breedte maal hoogte. Wat er niet is, laat u leeg.'}</p>
   <div class="velden">${v('plat', 'Plat dak', 'm²')}${v('schuin', 'Schuin dak', 'm²')}${v('gevel', 'Gevel', 'm²', { hulp: gemeten ? 'Alleen buitenmuren, inclusief ramen' : 'Alle buitenmuren samen, inclusief ramen' })}${v('goot', 'Dakgoot', 'm')}${v('goothoogte', 'Hoogte tot de goot', 'm')}${v('bouwjaar', 'Bouwjaar', '', { heel: true, max: 4, na: '' })}${v('appartementen', 'Aantal appartementen', '', { heel: true, max: 3, klas: 'heel', na: '', hulp: een ? 'Bij dit pand hoort één adres. Is het gesplitst, vul dan het aantal appartementen in.' : '' })}</div>
   <p class="melding veel" data-veel${+m.appartementen > 12 ? '' : ' hidden'}>Boven de twaalf appartementen is er vaak ook een lift of een gezamenlijke ketel. De berekening werkt, maar laat een bouwkundige het plan nalopen.</p>
   ${s.panden.length && s.panden.length < 4 ? `<div class="erbij"><button type="button" class="tekstknop" data-doe="erbij" aria-expanded="false">Nog een pand toevoegen</button><div class="erbij-veld" hidden></div></div>` : ''}`;
@@ -183,13 +183,13 @@ async function start(a, erbij = false) {
       const nul = s.nul ||= [r.vlakken[0].ringen[0][0][0], r.vlakken[0].ringen[0][0][1]].map(Math.round);
       s.panden.push({ id: r.pand, naam: a.naam, gemeten: true, adressen: r.adressen, bouwjaar: r.bouwjaar, marge: r.marge, meetjaar: r.meetjaar, hoogte: r.hoogte, betrouwbaar: r.betrouwbaar, vlakken: r.vlakken.map(v => ({ soort: v.soort, buiten: v.buiten, helling: v.helling && Math.round(v.helling), ringen: v.ringen.map(g => g.map(p => [rond(p[0] - nul[0]), rond(p[1] - nul[1]), rond(p[2])])) })) });
       for (const k of ['plat', 'schuin', 'gevel', 'goot']) plus(k, r[k]); if (r.goothoogte) m.goothoogte = Math.max(m.goothoogte || 0, Math.round(r.goothoogte * 10) / 10);
-      plus('appartementen', r.adressen); m.bouwjaar ||= r.bouwjaar; }
+      plus('appartementen', r.adressen); m.bouwjaar ||= r.bouwjaar; if (s.panden.some(p => p.betrouwbaar === false)) s.melding = 'twijfel'; }
   } else { s.melding = uitslag; if (r?.adressen && !erbij) { m.appartementen = r.adressen; m.bouwjaar = r.bouwjaar; } }
   await toonPand(); toon('controle', { geschiedenis: history.state?.stap !== 'controle' });
 }
 
 /* ---------- bediening ---------- */
-vraag.addEventListener('submit', e => { e.preventDefault(); if (stap.id !== 'laden' && stap.id !== 'uitkomst') verder(); });
+vraag.addEventListener('stap', e => { e.preventDefault(); if (stap.id !== 'laden' && stap.id !== 'uitkomst') verder(); });
 vraag.addEventListener('change', e => { const n = e.target.name;
   if (n?.startsWith('x-')) e.target.closest('.extra').querySelector('.velden').hidden = !e.target.checked;
   if (stap.id === 'verdeling' && n === 'soort') $('.breuken', vraag).hidden = gekozen('soort') !== 'breuk';
@@ -210,7 +210,7 @@ hulp.addEventListener('click', async e => {
 });
 // Een formulier in een formulier mag niet, daarom is dit een los blok met dezelfde werking.
 function maakErbij(v) {
-  const f = v.firstElementChild, zend = () => f.dispatchEvent(new Event('submit', { cancelable: true }));
+  const f = v.firstElementChild, zend = () => f.dispatchEvent(new Event('stap', { cancelable: true }));
   maakAdresveld(f, a => { const g = controleLees(true); if (g) return fout(g); start({ id: a.id, naam: a.naam }, true); });
   f.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.defaultPrevented) { e.preventDefault(); zend(); } }); $('[data-voegtoe]', f).addEventListener('click', zend);
 }

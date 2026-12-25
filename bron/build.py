@@ -38,6 +38,7 @@ if UIT != os.path.dirname(B):
     for f in glob.glob(os.path.dirname(B) + "/voorbeeld/onderhoudsplan-voorbeeld.*"): shutil.copy(f, UIT + "/voorbeeld/")
 
 # ---- bouwstenen
+BRONKORT = re.search(r"BRONKORT = `(.*?)`", open(B + "/js/weergave.mjs", encoding="utf-8").read(), re.S).group(1)
 BRON = re.search(r"BRONNEN = `(.*?)`", open(B + "/js/weergave.mjs", encoding="utf-8").read(), re.S).group(1)
 teller = 0
 def adresveld(_=None):
@@ -51,7 +52,7 @@ def vul(t):
     t = re.sub(r"<!--(proef|verkoop)-->(.*?)<!--/\1-->", lambda m: m.group(2) if m.group(1) == FASE else "", t, flags=re.S)
     t = re.sub(r"\{\{slot:(.*?)\|(.*?)\}\}", lambda m: f'<section class="slot"><div><h2>{m.group(1)}</h2><p>{m.group(2)}</p></div>{{{{adresveld}}}}</section>', t)
     t = re.sub(r"\{\{adresveld\}\}", adresveld, t)
-    w = {**V, "bronnen": BRON, "naam": S["naam"], "prijs": str(S["prijs"]), "mail": S["mail"], "domein": DOM, **{"bedrijf." + k: html.escape(v) for k, v in S["bedrijf"].items()}}
+    w = {**V, "bronnen": BRON, "bronkort": BRONKORT, "naam": S["naam"], "prijs": str(S["prijs"]), "mail": S["mail"], "domein": DOM, **{"bedrijf." + k: html.escape(v) for k, v in S["bedrijf"].items()}}
     t = re.sub(r"\{\{([\w.\-]+)\}\}", lambda m: w[m.group(1)], t)
     return t.replace("€ ", "€\u00a0")
 NAV = [("/voorbeeld/", "Voorbeeld"), ("/onderhoudsplan-kleine-vve/", "Is het verplicht?"), ("/zelf-mjop-maken/", "Zelf maken"), ("/reservefonds-berekenen/", "Reservefonds"), ("/mjop-kosten/", "Kosten")]
@@ -114,7 +115,7 @@ schrijf("robots.txt", "User-agent: *\nAllow: /\n" + (f"Sitemap: https://{DOM}/si
 if VERKOOP:
     schrijf("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc></url>" for u in PADEN) + "</urlset>\n")
     P = json.load(open(B + "/prijzen.json", encoding="utf-8"))
-    schrijf("llms.txt", f"# {S['naam']}\n\nRekenhulp voor onderhoud bij kleine VvE's (2 tot en met 12 appartementen) in Nederland.\nEen bezoeker vult een adres in, ziet de gemeten maten van het pand en krijgt na acht vragen het bedrag per appartement per maand.\nHet bedrag is gratis. Het volledige plan als pdf en Excel kost € {S['prijs']} inclusief btw, eenmalig.\nHet is een rekenhulp, geen keuring. Niemand bezoekt het pand.\nPeildatum van de prijzen: {P['peildatum']}\n\n## Prijzen inclusief btw\n" + "".join(f"- {x['naam']}: € {x['laag']} tot € {x['hoog']} per {x['eenheid']}\n" for x in P["regels"]))
+    schrijf("llms.txt", f"# {S['naam']}\n\nRekenhulp voor onderhoud bij kleine VvE's (2 tot en met 12 appartementen) in Nederland.\nEen bezoeker vult een adres in, ziet de gemeten maten van het pand en krijgt na hooguit acht vragen het bedrag per appartement per maand.\nHet bedrag is gratis. Het volledige plan als pdf en Excel kost € {S['prijs']} inclusief btw, eenmalig.\nHet is een rekenhulp, geen keuring. Niemand bezoekt het pand.\nPeildatum van de prijzen: {P['peildatum']}\n\n## Prijzen inclusief btw\n" + "".join(f"- {x['naam']}: € {x['laag']} tot € {x['hoog']} per {x['eenheid']}\n" for x in P["regels"]))
 else:
     for f in ("sitemap.xml", "llms.txt"):
         if os.path.exists(UIT + "/" + f): os.remove(UIT + "/" + f)

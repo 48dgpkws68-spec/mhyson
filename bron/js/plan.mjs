@@ -15,7 +15,7 @@ const getal = v => Number.isFinite(+v) && +v > 0 ? +v : 0;
 // Een antwoord over de staat omzetten naar wat de rekenkern verwacht.
 export function staatVan(a, bouwjaar) {
   if (!a) return {};
-  if (a.nooit && bouwjaar) return { laatst: +bouwjaar };
+  if (a.nooit && bouwjaar) return { laatst: +bouwjaar, nooit: true };
   if (a.laatst) return { laatst: +a.laatst };
   return { staat: a.staat || 'redelijk' };
 }
@@ -50,7 +50,7 @@ export function opstellen(s, T, nu = new Date()) {
   let nuUitkomst = null;
   if (nuInleg !== null) { const p = spaarpot(plan.perJaar, nuInleg, saldo, eerste); nuUitkomst = { inleg: nuInleg, genoeg: p.tekort < 30, teWeinig: Math.max(0, inlegZonderTekort(plan.perJaar, saldo) - nuInleg), onderGelijk: nuInleg < gelijk - .5 }; }
   return { eerste, laatste: plan.laatste, app, plan, laag, hoog, tien, saldo, herbouw, half: herbouw ? halfProcent(herbouw) : 0, gelijk, tekort: pot.tekort, tekortJaar: pot.tekortJaar, zonder,
-    keuze, inleg, stand: gekozen.stand, laagste: gekozen.laagste, inlegTekortJaar: gekozen.tekortJaar, breuk, delen: veilig, bedragen, open, nuUitkomst, hoeveel, openingen: s.gevel?.openingen ?? .25, leeg: plan.totaal === 0 };
+    keuze, inleg, stand: gekozen.stand, laagste: gekozen.laagste, inlegTekortJaar: gekozen.tekortJaar, breuk, saldoLeeg: s.geld?.saldo === '' || s.geld?.saldo == null, delen: veilig, bedragen, open, nuUitkomst, hoeveel, openingen: s.gevel?.openingen ?? .25, leeg: plan.totaal === 0 };
 }
 
 export const naamVve = s => (s.vve || '').trim() || (s.adres ? 'VvE ' + s.adres.split(',')[0] : 'Uw VvE');
@@ -61,6 +61,6 @@ export const bedragTekst = t => t.replace(/€(?=\d)/g, '€\u00a0');
 // Alles wat werkboek.mjs nodig heeft.
 export function werkboekInvoer(s, u, T, nu) {
   const gebruikt = new Set(u.plan.regels.map(r => r.naam));
-  return { vve: naamVve(s), adres: s.adres || 'zelf ingevulde maten', datum: datumTekst(nu), plan: u.plan, saldo: u.saldo, inleg: Math.round(u.inleg * 100) / 100, herbouwwaarde: u.herbouw, delen: u.delen,
+  return { vve: naamVve(s), adres: s.adres || 'zelf ingevulde maten', datum: datumTekst(nu), plan: u.plan, saldo: u.saldo, saldoLeeg: u.saldoLeeg, inleg: Math.round(u.inleg * 100) / 100, herbouwwaarde: u.herbouw, delen: u.delen,
     bronnen: T.regels.filter(r => gebruikt.has(r.naam)).flatMap(r => r.bronnen.map(b => [r.naam, b.naam, b.datum, bedragTekst(b.tekst), b.url])) };
 }

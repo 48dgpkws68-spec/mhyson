@@ -2,6 +2,9 @@
 const rustig = matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.documentElement.classList.add('js');
 
+// Een stap in de rekenhulp is geen verstuurd formulier. De gedeelde teller telt elke submit, daarom vangen wij hem hier eerder op en gaat hij als 'stap' verder.
+addEventListener('submit', e => { if (!e.target.matches?.('[data-adresveld], [data-reservefonds], #rekenhulp')) return; e.preventDefault(); e.stopImmediatePropagation(); e.target.dispatchEvent(new Event('stap', { cancelable: true })); }, true);
+
 const zie = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); zie.unobserve(e.target); } }), { threshold: .15 });
 document.querySelectorAll('.rolmaat, .tijdlijn').forEach(e => zie.observe(e));
 

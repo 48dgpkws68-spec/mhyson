@@ -3,7 +3,7 @@
 // https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.mini.min.js
 const r2 = n => Math.round(n * 100) / 100;
 
-export function maakWerkboek(XLSX, { vve = '', adres = '', datum, plan, saldo = 0, inleg, herbouwwaarde = 0, namen = [], delen = [], bronnen = [] }) {
+export function maakWerkboek(XLSX, { vve = '', adres = '', datum, plan, saldo = 0, saldoLeeg = false, inleg, herbouwwaarde = 0, namen = [], delen = [], bronnen = [] }) {
   const wb = XLSX.utils.book_new(), geld = '#,##0.00';
   const eind = plan.regels.length + 1, jaren = plan.perJaar.length, laatste = jaren + 1;
   const f = (formule, v, z) => ({ t: 'n', f: formule, v: r2(v), ...(z ? { z } : {}) });
@@ -24,13 +24,13 @@ export function maakWerkboek(XLSX, { vve = '', adres = '', datum, plan, saldo = 
     ['Gemaakt op', datum],
     ['Alle kosten samen', f(`SUM('Per jaar'!B2:B${laatste})`, plan.totaal, geld)],
     ['Gelijk verdeeld per jaar', f(`B5/${jaren}`, plan.perJaarGelijk, geld)],
-    ['Nu in het reservefonds', g(saldo)],
+    [saldoLeeg ? 'Reservefonds, niet ingevuld, vul het hier in' : 'Nu in het reservefonds', g(saldo)],
     ['Inleg per jaar, pas dit gerust aan', g(inleg)],
     ['Laagste stand in deze jaren', f(`MIN('Per jaar'!D2:D${laatste})`, laag, geld)],
-    ['Herbouwwaarde volgens de polis', herbouwwaarde ? g(herbouwwaarde) : 'staat op de opstalpolis'],
-    ['Route van 0,5 procent, per jaar', herbouwwaarde ? f('B10*0.005', herbouwwaarde * 0.005, geld) : 'vul eerst de herbouwwaarde in'],
+    ['Herbouwwaarde volgens de polis', herbouwwaarde ? g(herbouwwaarde) : { t: 's', v: 'vul hier in, staat op de opstalpolis', z: geld }],
+    ['Route van 0,5 procent, per jaar', { ...(herbouwwaarde ? { t: 'n', v: r2(herbouwwaarde * .005) } : { t: 's', v: 'vul eerst de herbouwwaarde in' }), f: 'IF(ISNUMBER(B10),B10*0.005,"vul eerst de herbouwwaarde in")', z: geld }],
     ['Prijzen', 'van nu, inclusief btw, zonder prijsstijging'],
-  ], [38, 44]);
+  ], [44, 44]);
 
   blad('Onderdelen', [
     ['Onderdeel', 'Hoeveelheid', 'Eenheid', 'Prijs per eenheid', 'Bedrag per keer', 'Eerste jaar', 'Elke hoeveel jaar', 'Toelichting'],
@@ -38,7 +38,7 @@ export function maakWerkboek(XLSX, { vve = '', adres = '', datum, plan, saldo = 
       const q = r.hoeveel || 1;
       const uitleg = r.id === 'eigen' ? 'eigen bedrag van de VvE'
         : !r.jaren[0] ? 'valt na de laatste jaren van dit plan'
-        : r.geschat ? 'jaar geschat op de staat van nu' : 'jaar volgt uit de laatste beurt';
+        : r.geschat ? 'jaar geschat op de staat van nu' : r.nooit ? 'nog nooit gedaan, gerekend vanaf het bouwjaar' : 'jaar volgt uit de laatste beurt';
       return [r.naam, r2(q), r.eenheid || 'keer', g(r.bedrag / q), f(`B${i + 2}*D${i + 2}`, r.bedrag, geld),
         r.jaren[0] || plan.laatste + 1, r.elke || 99, uitleg];
     }),

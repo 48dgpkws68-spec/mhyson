@@ -1,14 +1,14 @@
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
-// node test-werkboek.mjs <uitvoer.xlsx>, daarna python3 controle-werkboek.py <uitvoer.xlsx>
+// node test-werkboek.mjs <uitvoer.xlsx> <volledig pad van xlsx.mini.min.cjs>, daarna python3 controle-werkboek.py <uitvoer.xlsx>
 const D = fileURLToPath(new URL('./', import.meta.url)), uit = process.argv[2];
-if (!uit) { console.log('Geef het pad van het Excel-bestand mee.'); process.exit(1); }
-const { maakWerkboek } = await import('./werkboek.mjs');
+if (!uit || !process.argv[3]) { console.log('Geef het pad van het Excel-bestand en dat van xlsx.mini.min.cjs mee.'); process.exit(1); }
+const { maakWerkboek } = await import('../js/werkboek.mjs');
 const k = await import('../js/rekenkern.mjs');
-const T = JSON.parse(fs.readFileSync(D + 'prijzen.json'));
-const m = JSON.parse(fs.readFileSync(D + 'voorbeeld-pand.json'));
-const XLSX = createRequire(import.meta.url)('./xlsx.mini.min.cjs');
+const T = JSON.parse(fs.readFileSync(D + '../prijzen.json'));
+const m = JSON.parse(fs.readFileSync(D + '../voorbeeld-pand.json'));
+const XLSX = createRequire(import.meta.url)(process.argv[3]);
 const h = k.hoeveelheden({ ...m, openingen: 0.25, appartementen: 4, regenpijpen: 2 });
 const regels = [k.kies(T, 'platdak', 'bitumen'), k.kies(T, 'schuindak', 'keramisch'), k.kies(T, 'goot', 'zink'), k.kies(T, 'regenpijp'), k.kies(T, 'voegwerk'), k.kies(T, 'steiger'), k.kies(T, 'schilderwerk')];
 const antwoorden = { platdak: { laatst: 2008 }, schuindak: { staat: 'redelijk' }, goot: { laatst: 2001 }, regenpijp: { laatst: 2001 }, voegwerk: { staat: 'redelijk' }, schilderwerk: { laatst: 2022 } };

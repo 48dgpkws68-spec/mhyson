@@ -4,7 +4,7 @@
 <section class="held">
  <div class="held-tekst">
   <h1>Hoeveel moet uw kleine VvE sparen voor onderhoud?</h1>
-  <p class="antwoord">Dat hangt af van het dak, de gevel en het schilderwerk. Vul het adres in: wij halen de gemeten maten van uw pand op. Na acht vragen ziet u het bedrag per appartement per maand.</p>
+  <p class="antwoord">Dat hangt af van het dak, de gevel en het schilderwerk. Vul het adres in: wij halen de gemeten maten van uw pand op. Na hooguit acht vragen ziet u het bedrag per appartement per maand.</p>
   {{adresveld}}
  </div>
  <figure class="held-beeld">
@@ -18,7 +18,7 @@
  <div class="rolmaat" aria-hidden="true"><div class="lint"></div></div>
  <ol>
   <li><h3>Adres invullen</h3><p>Uw pand verschijnt in 3D, met dak, gevel en goot in meters. De maten komen uit een landelijke meting vanuit de lucht.</p></li>
-  <li><h3>Acht vragen beantwoorden</h3><p>Bijvoorbeeld wanneer het dak is vernieuwd. Weet u het niet, dan kiest u goed, redelijk of slecht.</p></li>
+  <li><h3>Hooguit acht vragen beantwoorden</h3><p>Bijvoorbeeld wanneer het dak is vernieuwd. Weet u het niet, dan kiest u goed, redelijk of slecht.</p></li>
   <li><h3>Het bedrag zien</h3><p>Per jaar en per appartement. U ziet ook in welk jaar u geld tekortkomt als u niets verandert.</p></li>
  </ol>
 </section>
@@ -70,7 +70,7 @@
 </main>
 <section id="hulp" hidden aria-label="Rekenhulp">
  <div class="hulp-boven"><div class="voortgang"><div class="spoor" aria-hidden="true"><div class="lint"></div></div><p class="voortgang-tekst" aria-live="polite"></p></div>
- <div class="hulp-beeld"><div class="toneel"></div><p class="bron-kort">{{bronnen}}</p></div></div>
+ <div class="hulp-beeld"><div class="toneel"></div><p class="bron-kort"><span class="vol">{{bronnen}}</span><span class="kort">{{bronkort}}</span></p></div></div>
  <form class="hulp-vraag" id="rekenhulp" novalidate></form>
  <div class="hulp-breed"></div>
  <div class="hulp-voet"><button type="button" class="tekstknop" data-doe="wis">Wis mijn antwoorden</button><p class="klein">{{bronnen}}</p></div>

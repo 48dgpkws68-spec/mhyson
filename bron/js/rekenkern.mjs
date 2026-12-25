@@ -31,7 +31,7 @@ export function maakPlan({ regels, hoeveel, antwoorden = {}, eigen = [], eerste,
   for (const r of regels) { const q = hoeveel[r.id]; if (!q) continue;
     const a = r.id === 'steiger' ? antwoorden.voegwerk : antwoorden[r.id];
     if (!r.cyclus && !a?.jaar) continue;                                             // alleen op verzoek
-    zet(r.naam, q * per(r), eersteBeurt(r.cyclus, a, eerste), r.cyclus, { id: r.id, hoeveel: q, eenheid: r.eenheid, laag: q * r.laag, hoog: q * r.hoog, elke: r.cyclus, geschat: !a?.laatst && !a?.jaar }); }
+    zet(r.naam, q * per(r), eersteBeurt(r.cyclus, a, eerste), r.cyclus, { id: r.id, hoeveel: q, eenheid: r.eenheid, laag: q * r.laag, hoog: q * r.hoog, elke: r.cyclus, geschat: !a?.laatst && !a?.jaar, nooit: !!a?.nooit }); }
   for (const e of eigen) if (e.bedrag > 0) zet(e.naam, e.bedrag, Math.max(eerste, e.jaar || eerste), e.elke, { id: 'eigen', elke: e.elke || 0, geschat: false });
   const totaal = perJaar.reduce((a, b) => a + b, 0);
   return { eerste, laatste, regels: uit, perJaar, totaal, perJaarGelijk: totaal / jaren };

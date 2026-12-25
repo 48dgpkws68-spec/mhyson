@@ -199,6 +199,7 @@ td small,th small{display:block;color:var(--bij);font-weight:420}
 .feiten dd{margin:0;font-weight:780;font-size:1.35rem;font-stretch:106%;letter-spacing:-.015em}
 .melding{background:var(--vlak);border:var(--lijn);border-left:7px solid var(--inkt);padding:14px 18px;margin:0 0 18px;max-width:62ch}
 .melding p{margin:0}
+.kop h1+.melding{margin-top:24px}
 .melding .knop{margin-top:14px;min-height:48px}
 ul.open{padding-left:1.15em}
 
@@ -235,6 +236,7 @@ ul.open{padding-left:1.15em}
 .hulp-beeld{flex:1;min-height:0;display:flex;flex-direction:column}
 .toneel{flex:1;min-height:0;position:relative}
 .bron-kort{margin:0;padding:10px 18px 12px;border-top:var(--lijn);font-size:.8125rem;line-height:1.4;color:var(--bij);max-width:none}
+.bron-kort .kort{display:none}
 .zonder-model .bron-kort{display:none}
 .toneel-maten{margin:0;height:100%;padding:clamp(18px,4vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:0 28px;align-content:center}
 .toneel-maten div{border-top:var(--lijn);padding:10px 0 14px}
@@ -363,8 +365,9 @@ ul.open{padding-left:1.15em}
 .blad .feiten small{display:block;font-weight:420;letter-spacing:0;color:var(--bij);font-stretch:100%}
 .blad .tijdlijn ol{height:46mm}
 .blad .tijdlijn li:last-child .jaar{border-right-width:3px}
-.blad .tijdlijn .blok{height:calc(var(--h)*36mm);margin:0 1px;transform:none!important;transition:none}
-.blad .tijdlijn .bedrag{display:none}
+.blad .tijdlijn .blok{height:calc(var(--h)*25mm);margin:0 1px;transform:none!important;transition:none}
+.blad .tijdlijn .bedrag{writing-mode:vertical-rl;transform:rotate(180deg);align-self:center;font-size:7.5pt;line-height:1;font-weight:650;font-stretch:100%;letter-spacing:0;padding:1.2mm 0 0}
+.blad .tijdlijn .bedrag:before{content:none}
 .blad .tijdlijn .jaar{font-size:7.5pt;height:8mm;padding:3mm 0 0 2px;border-left-width:1px;background-size:100% 1.6mm}
 .blad .tijdlijn figcaption{max-width:none;font-size:8.5pt;margin-top:2mm}
 .blad .besluit{padding:7mm}
@@ -434,7 +437,8 @@ ul.open{padding-left:1.15em}
  .hulp-boven{position:sticky;top:0;z-index:10;height:34vh;height:34svh;min-height:220px;border-left:0;border-bottom:var(--lijn)}
  .voortgang{gap:12px;padding-right:14px}.spoor{height:30px}.voortgang-tekst{font-size:.9375rem}
  .spoor .lint{background-size:100% 1px,100% 17px,100% 12px,100% 7px}
- .bron-kort{padding:4px 14px;font-size:.6875rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-top:0}
+ .bron-kort{padding:4px 14px 5px;font-size:.8125rem;line-height:1.3;border-top:0}
+ .bron-kort .vol{display:none}.bron-kort .kort{display:inline}
  .toneel-maten{padding:10px var(--rand)}.toneel-maten div{padding:6px 0}
  .hulp-voet .klein{display:block}
  .zonder-model .hulp-voet .klein{display:none}
@@ -489,7 +493,8 @@ ul.open{padding-left:1.15em}
  #bladen:not(.meten) .blad .tijdlijn .jaar{font-size:1rem;height:auto;padding:0 0 0 18px;background-size:9px 100%}
  #bladen:not(.meten) .blad .tijdlijn ol{height:auto}
  #bladen:not(.meten) .blad .tijdlijn .blok{height:14px;margin:8px 0 0 -10px}
- #bladen:not(.meten) .blad .tijdlijn .bedrag{display:block}
+ #bladen:not(.meten) .blad .tijdlijn .bedrag{writing-mode:horizontal-tb;transform:none;align-self:auto;font-size:1rem;line-height:30px;font-weight:720;padding:0 0 0 10px}
+ #bladen:not(.meten) .blad .tijdlijn .bedrag:before{content:"€\00a0"}
  #bladen:not(.meten) .blad .feiten{grid-template-columns:1fr 1fr;gap:0 24px}
  #bladen:not(.meten) .vb-kop h1{font-size:2.1rem}
  #bladen:not(.meten) .vb-foto{height:auto}
@@ -504,7 +509,8 @@ ul.open{padding-left:1.15em}
  .blad .tijdlijn li,.blad .tijdlijn li.werk{flex-flow:column;justify-content:flex-end;align-items:stretch;min-height:0;padding:0}
  .blad .tijdlijn .jaar,.blad .tijdlijn li:last-child .jaar{position:static;order:0;width:auto;height:8mm;border:0;border-left:1px solid var(--inkt);line-height:1.5;padding:3mm 0 0 2px;font-size:7.5pt;background-size:100% 1.6mm}
  .blad .tijdlijn .jaar i{position:absolute;clip-path:inset(50%)}
- .blad .tijdlijn .blok{width:auto;height:calc(var(--h)*36mm);margin:0 1px}
+ .blad .tijdlijn .blok{width:auto;height:calc(var(--h)*25mm);margin:0 1px}
+ .blad .tijdlijn .bedrag{order:-1}
  .blad .tijdlijn .wat{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 }
 @media print{

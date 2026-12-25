@@ -3,6 +3,7 @@
 const PDOK = 'https://api.pdok.nl/bzk/locatieserver/search/v3_1';
 const BAG = 'https://service.pdok.nl/kadaster/bag/wfs/v2_0';
 const DRIED = 'https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.';
+export const MAXMARGE = 1;   // meter
 export class Meetfout extends Error { constructor(code, tekst) { super(tekst); this.code = code; } }
 
 async function haal(url, ms = 12000) {
@@ -41,8 +42,8 @@ export async function gebouw(pand) {
   if (!vlakken.length) throw new Meetfout('geen-model', 'geen 3D-model');
   const dak = vlakken.filter(w => w.soort === 'RoofSurface'), som = l => l.reduce((t, w) => t + w.opp, 0), g = gootVan(vlakken, a.b3_h_maaiveld);
   const totaal = som(dak), plat = som(dak.filter(w => !(w.helling > 10))), grond = a.b3_opp_grond;
-  // Klopt de meting? Het dak hoort bij de grond te passen en de bron mag het model niet zelf afkeuren.
-  const verhouding = totaal / grond, betrouwbaar = a.b3_kwaliteitsindicator !== false && verhouding > .7 && verhouding < 2.6 && a.b3_opp_buitenmuur > 10;
+  // Klopt de meting? Het dak hoort bij de grond te passen, de bron mag het model niet zelf afkeuren en het model mag hooguit een meter afwijken van de gemeten punten.
+  const verhouding = totaal / grond, betrouwbaar = a.b3_kwaliteitsindicator !== false && verhouding > .7 && verhouding < 2.6 && a.b3_opp_buitenmuur > 10 && !(a.b3_rmse_lod22 > MAXMARGE);
   return { dak: totaal, plat, schuin: totaal - plat, gevel: a.b3_opp_buitenmuur, gedeeld: a.b3_opp_scheidingsmuur, grond, hoogte: a.b3_h_dak_max - a.b3_h_maaiveld, goot: g.lengte, goothoogte: g.hoogte,
     marge: a.b3_rmse_lod22, meetjaar: a.b3_pw_datum, betrouwbaar, vlakken };
 }

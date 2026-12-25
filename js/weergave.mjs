@@ -20,7 +20,7 @@ export function tijdlijn(u) {
 }
 
 const jarenTekst = (r, u) => r.jaren.length ? lijst(r.jaren.map(String)) : `na ${u.laatste}`;
-const staatTekst = r => r.id === 'eigen' ? 'eigen bedrag van de VvE' : r.geschat ? 'geschat' : r.elke ? 'uit de laatste beurt' : 'zelf gekozen';
+const staatTekst = r => r.id === 'eigen' ? 'eigen bedrag van de VvE' : r.geschat ? 'geschat' : r.nooit ? 'gerekend vanaf het bouwjaar' : r.elke ? 'uit de laatste beurt' : 'zelf gekozen';
 
 export function onderdelen(u, T) {
   const rij = r => { const p = T.regels.find(x => x.naam === r.naam), bron = p ? uniek(p.bronnen.map(b => b.naam.split(',')[0])).join(', ') : 'opgave van de VvE';
@@ -35,6 +35,14 @@ export function perJaarTabel(u) {
 export function verdeling(u) {
   const som = u.delen.reduce((a, b) => a + b, 0);
   return `<table class="cijfers"><thead><tr><th scope="col">Appartement</th><th scope="col">Aandeel</th><th scope="col">Per maand</th><th scope="col">Per jaar</th></tr></thead><tbody>${u.delen.map((d, i) => `<tr><th scope="row">Appartement ${i + 1}</th><td>${maat(d, d % 1 ? 2 : 0)} van ${maat(som, som % 1 ? 2 : 0)}</td><td>${cent(u.bedragen[i])}</td><td>${cent(u.bedragen[i] * 12)}</td></tr>`).join('')}</tbody></table>`;
+}
+
+// Bij gelijke delen en meer dan twaalf appartementen is een regel per appartement zinloos: dan staan gelijke bedragen samen op een regel.
+export function verdeelTabel(u) {
+  const som = u.delen.reduce((a, b) => a + b, 0), g = [];
+  u.delen.forEach((d, i) => { const v = g.at(-1); if (!u.breuk && u.app > 12 && v && v.b === u.bedragen[i]) v.tot = i + 1; else g.push({ van: i + 1, tot: i + 1, d, b: u.bedragen[i] }); });
+  return ['cijfers', '<tr><th scope="col">Appartement</th><th scope="col">Aandeel</th><th scope="col">Per maand</th><th scope="col">Per jaar</th></tr>',
+    g.map(x => `<tr><th scope="row">Appartement ${x.van}${x.tot > x.van ? ` tot en met ${x.tot}` : ''}</th><td>${x.tot > x.van ? 'elk ' : ''}${maat(x.d, x.d % 1 ? 2 : 0)} van ${maat(som, som % 1 ? 2 : 0)}</td><td>${cent(x.b)}</td><td>${cent(x.b * 12)}</td></tr>`)];
 }
 
 export function besluit(s, u, nu) {
@@ -60,4 +68,6 @@ export function openLijst(u) { return u.open.length ? `<ul class="open">${u.open
 
 export const NIET = ['de binnenkant van het pand en de fundering', 'scheuren, lekkages, houtrot en asbest', 'balkons, dakkapellen en schoorstenen, tenzij u ze zelf hebt toegevoegd', 'prijsstijgingen: alle bedragen zijn in prijzen van nu'];
 
+// Korte vermelding voor onder het pand op een telefoon. De hele tekst staat onderaan hetzelfde scherm.
+export const BRONKORT = `© <a href="https://docs.3dbag.nl/en/copyright" rel="noopener">3DBAG by tudelft3d and 3DGI</a> (CC BY 4.0), Kadaster`;
 export const BRONNEN = `Gebouwmodel: © <a href="https://docs.3dbag.nl/en/copyright" rel="noopener">3DBAG by tudelft3d and 3DGI</a> (CC BY 4.0). Wij hebben de vlakken opgeteld, de lengte van de goot afgeleid en het pand gedraaid weergegeven. Adres en gebouw: Basisregistratie Adressen en Gebouwen, Kadaster, via PDOK.`;

@@ -10,4 +10,4 @@ function reken() {
     + (p ? `<p><b>${p < j ? 'Uw onderhoudsplan is de lagere route.' : p > j ? 'De route van 0,5 procent is lager.' : 'Beide routes zijn gelijk.'}</b> ${p < j ? 'Dat mag, zolang het plan geldig is en door de vergadering is vastgesteld.' : p > j ? `Volgens uw plan is er wel ${euro(p - j)} per jaar meer nodig voor het werk dat eraan komt.` : ''}</p>` : '<p>Weet u nog niet wat een onderhoudsplan zou zeggen? Vul hieronder het adres in, dan ziet u het gratis.</p>');
   if (!geteld) { geteld = true; tel('reservefonds'); }
 }
-f.addEventListener('input', reken); f.addEventListener('submit', e => { e.preventDefault(); reken(); });
+f.addEventListener('input', reken); f.addEventListener('stap', e => { e.preventDefault(); reken(); });

@@ -29,7 +29,7 @@ export function maakAdresveld(form, kies) {
   ul.addEventListener('pointerdown', e => e.preventDefault());
   ul.addEventListener('click', e => { const li = e.target.closest('li'); if (li) pak([...ul.children].indexOf(li)); });
   document.addEventListener('click', e => { if (!form.contains(e.target)) sluit(); });
-  form.addEventListener('submit', async e => { e.preventDefault(); if (gekozen) return kies(gekozen); clearTimeout(klok);
+  form.addEventListener('stap', async e => { e.preventDefault(); if (gekozen) return kies(gekozen); clearTimeout(klok);
     if (inp.value.trim().length < 4) { zeg('Typ de straat, het huisnummer en de plaats.'); inp.focus(); return; }
     await zoek(); if (items.length === 1) pak(0); else if (items.length) { zeg('Kies uw adres uit de lijst.'); inp.focus(); } });
 }
