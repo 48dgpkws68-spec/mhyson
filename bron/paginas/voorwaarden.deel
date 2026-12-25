@@ -1,0 +1,15 @@
+{"pad":"/voorwaarden/","titel":"Voorwaarden | {{naam}}","omschrijving":"De voorwaarden bij het bestellen van een onderhoudsplan: prijs, levering, wat u zelf doet en wat wij doen bij een fout.","fase":"verkoop"}
+---
+<main class="pagina tekstpagina">
+<header class="kop"><h1>Voorwaarden</h1><p class="antwoord">€ {{prijs}} inclusief btw, eenmalig, op factuur. U hebt het plan direct.</p></header>
+<section class="deel"><h2>1. Wie wij zijn</h2><div><p>{{bedrijf.naam}}, handelend als {{naam}}, {{bedrijf.straat}}, {{bedrijf.postcode}} {{bedrijf.plaats}}. KvK-nummer {{bedrijf.kvk}}, btw-nummer {{bedrijf.btw}}. Mail: <a href="mailto:{{mail}}">{{mail}}</a>.</p></div></section>
+<section class="deel"><h2>2. Wat u koopt</h2><div><p>Een onderhoudsplan als pdf en Excel, berekend met uw antwoorden en met openbare gegevens over uw gebouw. Het is geen keuring en geen bouwkundig advies. Niemand bezoekt het pand.</p></div></section>
+<section class="deel"><h2>3. Voor wie</h2><div><p>Wij leveren aan verenigingen van eigenaars. U bestelt namens de VvE en verklaart dat u dat mag.</p></div></section>
+<section class="deel"><h2>4. Prijs en betalen</h2><div><p>€ {{prijs}} inclusief 21 procent btw, eenmalig. U krijgt een factuur op naam van de VvE en betaalt binnen 14 dagen.</p></div></section>
+<section class="deel"><h2>5. Levering</h2><div><p>Direct na het bestellen kunt u beide bestanden downloaden.</p></div></section>
+<section class="deel"><h2>6. Wat u zelf doet</h2><div><p>U controleert de maten en antwoorden en u beslist in de vergadering van eigenaars. Vraag een bouwkundige bij scheuren, verzakking, lekkage of asbest.</p></div></section>
+<section class="deel"><h2>7. Fout van ons</h2><div><p>Zit er een rekenfout in, dan maken wij het plan kosteloos opnieuw. Lukt dat niet, dan krijgt u uw geld terug.</p></div></section>
+<section class="deel"><h2>8. Aansprakelijkheid</h2><div><p>Wij vergoeden hooguit het bedrag dat u voor het plan hebt betaald. Die grens geldt niet bij opzet of bewuste roekeloosheid.</p></div></section>
+<section class="deel"><h2>9. Gebruik</h2><div><p>U mag het plan delen met eigenaars, kopers, makelaars, de bank en vakmensen.</p></div></section>
+<section class="deel"><h2>10. Recht</h2><div><p>Op de overeenkomst is Nederlands recht van toepassing.</p></div></section>
+</main>

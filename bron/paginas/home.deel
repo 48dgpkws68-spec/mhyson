@@ -1,0 +1,78 @@
+{"pad":"/","titel":"Onderhoudsplan voor een kleine VvE, uitgerekend op uw pand | {{naam}}","omschrijving":"Vul het adres in en zie uw pand in 3D met de gemeten vierkante meters. Reken gratis uit wat uw VvE de komende dertig jaar moet sparen.","klas":"home","schema":"app"}
+---
+<main id="thuis">
+<section class="held">
+ <div class="held-tekst">
+  <h1>Hoeveel moet uw kleine VvE sparen voor onderhoud?</h1>
+  <p class="antwoord">Dat hangt af van het dak, de gevel en het schilderwerk. Vul het adres in: wij halen de gemeten maten van uw pand op. Na acht vragen ziet u het bedrag per appartement per maand.</p>
+  {{adresveld}}
+ </div>
+ <figure class="held-beeld">
+  <div class="pand" data-voorbeeldpand><img src="/beeld/voorbeeld-pand.webp" width="1100" height="1000" alt="Voorbeeldpand in 3D met een gele rolmaat ernaast"></div>
+  <figcaption><b>Echt gemeten:</b> pand uit 1921, vier appartementen, 150 m² dak, 238 m² gevel, 14,5 meter hoog.<small>{{bronnen}}</small></figcaption>
+ </figure>
+</section>
+
+<section class="stappen" aria-labelledby="zo">
+ <h2 id="zo">Zo werkt het</h2>
+ <div class="rolmaat" aria-hidden="true"><div class="lint"></div></div>
+ <ol>
+  <li><h3>Adres invullen</h3><p>Uw pand verschijnt in 3D, met dak, gevel en goot in meters. De maten komen uit een landelijke meting vanuit de lucht.</p></li>
+  <li><h3>Acht vragen beantwoorden</h3><p>Bijvoorbeeld wanneer het dak is vernieuwd. Weet u het niet, dan kiest u goed, redelijk of slecht.</p></li>
+  <li><h3>Het bedrag zien</h3><p>Per jaar en per appartement. U ziet ook in welk jaar u geld tekortkomt als u niets verandert.</p></li>
+ </ol>
+</section>
+
+<section class="proefstuk" aria-labelledby="vb">
+ <div class="proefstuk-kop">
+  <div><h2 id="vb">Dit kwam eruit voor het pand hierboven</h2><p>De maten zijn echt gemeten. De antwoorden, het spaargeld en de herbouwwaarde zijn voorbeelden.</p></div>
+  <p class="reus"><span>€</span><b data-optellen>{{vb.maand}}</b><small>per appartement per maand</small></p>
+ </div>
+ {{vb.tijdlijn}}
+ <div class="proefstuk-voet"><p class="let"><b>Let op {{vb.tekortJaar}}.</b> Dan komt deze VvE {{vb.tekort}} tekort, omdat het grote werk eerder komt dan het spaargeld. Met {{vb.zonder}} per jaar gebeurt dat niet. Een eenmalige extra storting kan ook.</p><a class="knop licht" href="/voorbeeld/">Bekijk het hele voorbeeld</a></div>
+</section>
+
+<section class="inhoud-plan" aria-labelledby="plan">
+ <div>
+  <h2 id="plan">Wat er in het plan staat</h2>
+  <ul class="maatlijst">
+   <li>Alle onderdelen met hoeveelheid, prijs, bron en jaar</li>
+   <li>Dertig jaar vooruit, elk jaar op een eigen regel</li>
+   <li>De stand van het reservefonds</li>
+   <li>De bijdrage per appartement, gelijk of volgens de breukdelen</li>
+   <li>De vergelijking met de route van 0,5 procent</li>
+   <li>Een besluit dat de vergadering zo kan overnemen</li>
+   <li>Een pdf om te delen en een Excel om zelf aan te passen</li>
+  </ul>
+  <!--verkoop--><p class="prijsregel"><b>€ {{prijs}} inclusief btw, eenmalig.</b> U ziet het bedrag eerst en betaalt pas als u het plan wilt hebben.</p><!--/verkoop-->
+  <p>Vaklui noemen dit een MJOP, een meerjarenonderhoudsplan.</p>
+ </div>
+ <a class="bladen-beeld" href="/voorbeeld/" aria-label="Bekijk het voorbeeldplan"><img src="/beeld/plan-blad-1.webp" width="620" height="877" loading="lazy" alt="Voorblad van het voorbeeldplan met het pand in 3D"><img src="/beeld/plan-blad-4.webp" width="620" height="877" loading="lazy" alt="Blad met de kosten, de inleg en de stand per jaar"></a>
+</section>
+
+<section class="grens" aria-labelledby="niet">
+ <h2 id="niet">Wat dit niet is</h2>
+ <div><p class="groot">Dit is een rekenhulp. Er komt niemand langs.</p><p>Scheuren, lekkages, houtrot, fundering en asbest zien wij niet. Twijfelt u over de staat van het pand, laat dan eerst een bouwkundige kijken. Legt de gemeente u een onderhoudsplan op, dan moet een deskundige het maken.</p></div>
+</section>
+
+<section class="vragen" aria-labelledby="vr">
+ <h2 id="vr">Vragen</h2>
+ <div class="faq">
+  <details><summary>Is een onderhoudsplan verplicht?</summary><p>Nee, sparen wel. U kiest de manier: volgens een onderhoudsplan dat minstens tien jaar vooruitkijkt en hooguit vijf jaar oud is, of elk jaar minstens 0,5 procent van de herbouwwaarde van het pand. <a href="/onderhoudsplan-kleine-vve/">Lees wat de wet vraagt</a>.</p></details>
+  <details><summary>Mogen wij het plan zelf maken?</summary><p>Ja. In de toelichting bij de wet staat dat het bestuur of de leden het plan zelf mogen opstellen. Het telt pas als de vergadering van eigenaars het vaststelt.</p></details>
+  <details><summary>Hoe nauwkeurig is de meting?</summary><p>Wij bekeken 37 panden met 2 tot en met 12 woningen. Bij de helft week het model minder dan 35 centimeter af van de gemeten punten. Ramen, deuren, balkons en de dakrand buiten de gevel zitten er niet in. U kunt elke maat aanpassen.</p></details>
+  <details><summary>Waarom dertig jaar vooruit?</summary><p>Een dak gaat langer mee dan tien jaar. Kijkt u maar tien jaar vooruit, dan ziet u die kosten te laat. In een wetsvoorstel uit juli 2026 staat dat nieuwe plannen dertig jaar moeten beslaan. Dat is nog geen wet.</p></details>
+  <details><summary>Zitten prijsstijgingen erin?</summary><p>Nee. Alle bedragen zijn in prijzen van december 2026. Laat de bijdrage elk jaar meestijgen.</p></details>
+  <details><summary>Wat gebeurt er met mijn adres?</summary><p>Uw browser vraagt de maten rechtstreeks op bij het Kadaster en bij 3D BAG. Wij bewaren het adres niet. <a href="/privacy/">Lees meer over privacy</a>.</p></details>
+ </div>
+</section>
+{{slot:Meet uw eigen pand|Binnen vijf minuten weet u wat uw VvE moet sparen.}}
+</main>
+<section id="hulp" hidden aria-label="Rekenhulp">
+ <div class="hulp-boven"><div class="voortgang"><div class="spoor" aria-hidden="true"><div class="lint"></div></div><p class="voortgang-tekst" aria-live="polite"></p></div>
+ <div class="hulp-beeld"><div class="toneel"></div><p class="bron-kort">{{bronnen}}</p></div></div>
+ <form class="hulp-vraag" id="rekenhulp" novalidate></form>
+ <div class="hulp-breed"></div>
+ <div class="hulp-voet"><button type="button" class="tekstknop" data-doe="wis">Wis mijn antwoorden</button><p class="klein">{{bronnen}}</p></div>
+</section>
+<template id="erbij-sjabloon"><div class="adres"><label for="adres-erbij">Adres van het tweede pand</label><div class="adres-rij"><div class="adres-in"><input id="adres-erbij" type="text" role="combobox" aria-expanded="false" aria-controls="lijst-erbij" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Straat, huisnummer, plaats"><ul id="lijst-erbij" role="listbox" aria-label="Gevonden adressen" hidden></ul></div><button type="button" class="knop" data-voegtoe>Voeg toe</button></div><p class="adres-melding" role="status"></p></div></template>

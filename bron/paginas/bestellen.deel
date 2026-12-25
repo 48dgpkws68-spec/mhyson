@@ -1,0 +1,23 @@
+{"pad":"/bestellen/","titel":"Het volledige plan bestellen | {{naam}}","omschrijving":"Bestel het volledige onderhoudsplan van uw VvE als pdf en Excel, op factuur.","noindex":true,"fase":"verkoop","script":"bestellen"}
+---
+<main class="pagina bestelpagina">
+<header class="kop"><h1>Het volledige plan bestellen</h1><p class="antwoord">€ {{prijs}} inclusief btw, eenmalig. U krijgt het plan direct en betaalt binnen 14 dagen op factuur.</p></header>
+<section class="deel" id="bestel-leeg" hidden><h2>Eerst het pand</h2><div><p>In deze browser staan nog geen antwoorden. Vul eerst het adres van het pand in. Dan ziet u het bedrag en kunt u daarna bestellen.</p><p><a class="knop" href="/">Naar de rekenhulp</a></p></div></section>
+<section class="deel" id="bestel-blok" hidden><h2>Uw gegevens</h2><div>
+<p id="bestel-pand"></p>
+<form class="rekenblok" id="bestelformulier" novalidate>
+<div class="velden">
+<div class="veld"><label for="b1">Naam van de VvE</label><div class="veld-in"><input id="b1" name="vve" maxlength="80" autocomplete="organization" required></div></div>
+<div class="veld"><label for="b2">Uw naam</label><div class="veld-in"><input id="b2" name="naam" maxlength="80" autocomplete="name" required></div></div>
+<div class="veld heel"><label for="b3">E-mailadres</label><div class="veld-in"><input id="b3" name="email" type="email" maxlength="120" autocomplete="email" required></div><small>Hier sturen wij de factuur naartoe</small></div>
+<div class="veld heel"><label for="b4">Factuuradres</label><div class="veld-in"><input id="b4" name="factuuradres" maxlength="160" autocomplete="street-address" required></div><small>Straat, huisnummer, postcode en plaats</small></div>
+</div>
+<div class="lok" aria-hidden="true"><label for="b5">Laat dit leeg</label><input id="b5" name="_honey" tabindex="-1" autocomplete="off"></div>
+<label class="akkoord"><input type="checkbox" name="akkoord" required><span>Ik bestel namens de VvE en ga akkoord met de <a href="/voorwaarden/" target="_blank" rel="noopener">voorwaarden</a>.</span></label>
+<p class="fout" id="bestel-fout" role="alert"></p>
+<button class="knop" id="bestel-knop">Bestel en betaal € {{prijs}} op factuur</button>
+</form>
+<div class="melding" id="bestel-mis" role="alert" hidden><p>Het versturen lukt nu niet. Uw antwoorden staan er nog. Probeer het opnieuw of stuur de bestelling per mail. Die mail staat al voor u klaar.</p><button type="button" class="knop licht" id="bestel-mail">Open de mail</button></div>
+</div></section>
+<section class="deel"><h2>Wat u krijgt</h2><div><ul class="maatlijst"><li>Alle onderdelen met hoeveelheid, prijs, bron en jaar</li><li>Dertig jaar vooruit, elk jaar op een eigen regel</li><li>De bijdrage per appartement</li><li>Een besluit dat de vergadering kan overnemen</li><li>Een pdf om te delen en een Excel om zelf aan te passen</li></ul><p>Het is een rekenhulp. Er komt niemand langs en het is geen keuring.</p></div></section>
+</main>

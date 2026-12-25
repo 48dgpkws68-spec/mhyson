@@ -1,0 +1,8 @@
+{"pad":"/plan/","titel":"Onderhoudsplan | {{naam}}","omschrijving":"Het volledige onderhoudsplan van uw VvE, klaar om op te slaan als pdf.","noindex":true,"klas":"planpagina","script":"planblad"}
+---
+<main>
+<section id="plan-leeg" class="pagina" hidden><header class="kop"><h1>Hier komt uw plan te staan</h1><p class="antwoord">In deze browser staan nog geen antwoorden<!--verkoop--> of het plan is nog niet besteld<!--/verkoop-->. Vul eerst het adres van het pand in.</p><a class="knop" href="/">Naar de rekenhulp</a></header></section>
+<section id="plan-balk" hidden aria-label="Plan bewaren"><div class="velden"><div class="veld"><label for="vve">Naam van de VvE</label><div class="veld-in"><input id="vve" autocomplete="off" maxlength="80"></div></div><div class="veld"><label for="plan-adres">Adres op het voorblad</label><div class="veld-in"><input id="plan-adres" autocomplete="off" maxlength="120"></div></div></div><div class="knoppenrij"><button type="button" class="knop" id="bewaar">Bewaar als pdf</button><button type="button" class="knop licht" id="excel">Download als Excel</button><a class="tekstknop" href="/">Terug naar de uitkomst</a></div><p id="plan-melding" role="status">Kies in het afdrukscherm Bewaar als pdf, of druk het plan meteen af.</p></section>
+<div id="bladen"></div>
+<noscript><p class="pagina">De rekenhulp heeft JavaScript nodig. Gebruik anders het gratis <a href="/voorbeeld/onderhoudsplan-voorbeeld.xlsx">Excel-voorbeeld</a>.</p></noscript>
+</main>

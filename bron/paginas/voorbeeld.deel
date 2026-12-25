@@ -1,0 +1,24 @@
+{"pad":"/voorbeeld/","titel":"Voorbeeld van een MJOP voor een kleine VvE met vier appartementen | {{naam}}","omschrijving":"Een volledig onderhoudsplan voor een pand uit 1921 met vier appartementen: gemeten maten, kosten per jaar, reservefonds en een besluit voor de vergadering."}
+---
+<main class="pagina">
+<header class="kop"><h1>Voorbeeld: onderhoudsplan voor een pand met vier appartementen</h1>
+<p class="antwoord">Dit pand uit 1921 heeft {{vb.jaar}} per jaar nodig. Dat is {{vb.maandheel}} per appartement per maand. Bij elk bedrag staat waar het vandaan komt.</p>
+<p>De maten zijn echt gemeten. De antwoorden, het spaargeld en de herbouwwaarde zijn voorbeelden. Vakmensen noemen zo'n plan een MJOP.</p>
+<div class="knoppenrij"><a class="knop" href="/voorbeeld/onderhoudsplan-voorbeeld.pdf">Open het voorbeeld als pdf</a><a class="knop licht" href="/voorbeeld/onderhoudsplan-voorbeeld.xlsx" download data-meet="voorbeeld-excel">Download als Excel</a></div></header>
+
+<section class="deel"><h2>Het pand</h2><div>
+ <figure class="los-beeld"><div class="pand" data-voorbeeldpand><img src="/beeld/voorbeeld-pand.webp" width="1100" height="1000" alt="Het gemeten pand in 3D met een gele rolmaat"></div><figcaption><small>{{bronnen}}</small></figcaption></figure>
+ {{vb.maten}}
+</div></section>
+
+<section class="deel"><h2>De uitkomst</h2><div>{{vb.uitkomst}}<p>Afhankelijk van de prijs van de vakman ligt het tussen {{vb.laag}} en {{vb.hoog}} per jaar.</p>{{vb.tekorttekst}}{{vb.route}}</div></section>
+
+<section class="vol"><h2>Dertig jaar in één blik</h2>{{vb.tijdlijn}}</section>
+
+<section class="vol"><h2>Alle onderdelen</h2>{{vb.onderdelen}}<p>De dakpannen zijn redelijk en van gebakken klei. De volgende beurt valt na 2056. Die kosten zitten dus niet in dit bedrag, maar ze komen wel een keer.</p></section>
+
+<section class="deel"><h2>Elk jaar op een eigen regel</h2><div>{{vb.perjaar}}</div></section>
+<section class="deel"><h2>Verdeling per appartement</h2><div>{{vb.verdeling}}</div></section>
+<section class="deel"><h2>Besluit voor de vergadering</h2><div><p>Het plan telt pas als de vergadering van eigenaars het vaststelt. Deze tekst kunt u overnemen in de notulen.</p>{{vb.besluit}}</div></section>
+{{slot:Nu uw eigen pand|Vul het adres in. Het bedrag is gratis te zien.}}
+</main>

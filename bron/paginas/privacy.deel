@@ -1,0 +1,13 @@
+{"pad":"/privacy/","titel":"Privacy | {{naam}}","omschrijving":"Welke gegevens de rekenhulp gebruikt, wie ze ziet en wat er in uw eigen browser blijft."}
+---
+<main class="pagina tekstpagina">
+<header class="kop"><h1>Privacy</h1><p class="antwoord"><!--proef-->Uw adres en uw antwoorden komen niet bij ons terecht. Ze blijven in uw eigen browser.<!--/proef--><!--verkoop-->Uw adres en uw antwoorden blijven in uw eigen browser, tot u zelf een plan bestelt.<!--/verkoop--></p></header>
+<!--proef--><section class="deel"><h2>Wie verantwoordelijk is</h2><div><p>Nick van Straaten, bereikbaar via <a href="mailto:{{mail}}">{{mail}}</a>.</p></div></section><!--/proef-->
+<!--verkoop--><section class="deel"><h2>Wie verantwoordelijk is</h2><div><p>{{bedrijf.naam}}, {{bedrijf.straat}}, {{bedrijf.postcode}} {{bedrijf.plaats}}, KvK-nummer {{bedrijf.kvk}}, bereikbaar via <a href="mailto:{{mail}}">{{mail}}</a>.</p></div></section><!--/verkoop-->
+<section class="deel"><h2>Uw adres</h2><div><p>Typt u een adres, dan vraagt uw browser de maten rechtstreeks op bij PDOK van het Kadaster en bij 3D BAG. Die diensten zien daarbij uw IP-adres. <!--proef-->Wij krijgen het adres niet en bewaren het niet.<!--/proef--><!--verkoop-->Wij krijgen het adres alleen als u bestelt.<!--/verkoop--></p></div></section>
+<section class="deel"><h2>Uw antwoorden</h2><div><p>Die staan <!--proef-->alleen <!--/proef-->in uw eigen browser, zodat u later verder kunt. Met de knop "Wis mijn antwoorden" zijn ze weg.</p></div></section>
+<section class="deel"><h2>Bibliotheken</h2><div><p>De 3D-weergave en de Excel gebruiken hulpbestanden van cdnjs (Cloudflare). Die dienst ziet daarbij uw IP-adres.</p></div></section>
+<section class="deel"><h2>Bezoek tellen</h2><div><p>Wij tellen met Umami op onze eigen server, zonder cookies. Wij zien hoe vaak een pagina is bekeken, niet wie u bent.</p></div></section>
+<!--verkoop--><section class="deel"><h2>Bestellen</h2><div><p>Bestelt u een plan, dan ontvangen wij de naam van de VvE, uw naam, uw e-mailadres, het factuuradres en uw antwoorden. Die gebruiken wij voor de levering en de factuur. Factuurgegevens bewaren wij zeven jaar, omdat de wet dat vraagt.</p></div></section><!--/verkoop-->
+<section class="deel"><h2>Uw rechten</h2><div><p>U mag uw gegevens inzien, laten verbeteren of laten wissen. Stuur een mail naar het adres hierboven. Een klacht kunt u indienen bij de Autoriteit Persoonsgegevens.</p></div></section>
+</main>

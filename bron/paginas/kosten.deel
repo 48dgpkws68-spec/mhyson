@@ -1,0 +1,44 @@
+{"pad":"/mjop-kosten/","titel":"MJOP kosten voor een kleine VvE: wat vraagt een bureau? | {{naam}}","omschrijving":"Een bureau vraagt voor vier appartementen € 399 tot € 900 inclusief btw. Lees wat u daarvoor krijgt, wanneer subsidie 75 procent betaalt en wanneer zelf maken genoeg is."}
+---
+<main class="pagina">
+<header class="kop"><h1>Wat kost een MJOP voor een kleine VvE?</h1>
+<p class="antwoord">Een bureau vraagt voor vier appartementen € 399 tot € 900 inclusief btw. Zelf maken kan gratis in Excel.<!--verkoop--> Met onze rekenhulp kost het € {{prijs}}.<!--/verkoop--></p>
+<p>Een MJOP is een meerjarenonderhoudsplan. Wij noemen het verder gewoon een onderhoudsplan.</p></header>
+
+<section class="deel"><h2>De prijzen naast elkaar</h2><div>
+<table class="kaartjes"><thead><tr><th scope="col">Manier</th><th scope="col">Prijs voor vier appartementen</th><th scope="col">Wat u krijgt</th></tr></thead><tbody>
+<tr><th scope="row">Zelf in Excel</th><td data-kop="Prijs">Gratis</td><td data-kop="Wat u krijgt">U zoekt zelf de maten, prijzen en jaren op. <a href="/zelf-mjop-maken/">Download de Excel</a></td></tr>
+<!--proef--><tr><th scope="row">Rekenhulp {{naam}}</th><td data-kop="Prijs">Gratis in deze proefversie</td><td data-kop="Wat u krijgt">Gemeten maten, prijzen met bron, een pdf en een Excel. Niemand bekijkt het pand</td></tr><!--/proef-->
+<!--verkoop--><tr><th scope="row">Rekenhulp {{naam}}</th><td data-kop="Prijs">€ {{prijs}} inclusief btw</td><td data-kop="Wat u krijgt">Gemeten maten, prijzen met bron, een pdf en een Excel. Niemand bekijkt het pand</td></tr><!--/verkoop-->
+<tr><th scope="row">Bureaus, uit een vergelijking van tien aanbieders</th><td data-kop="Prijs">€ 399 tot € 900 inclusief btw</td><td data-kop="Wat u krijgt">Verschilt per aanbieder. Vraag altijd of er iemand komt kijken</td></tr>
+<tr><th scope="row">MJOP Beheer</th><td data-kop="Prijs">€ 549 exclusief btw, dat is € 664 inclusief btw</td><td data-kop="Wat u krijgt">Tarief voor 2 tot 4 appartementen. Een inspectie kost € 99 exclusief btw per uur</td></tr>
+</tbody></table>
+<p>Het bedrag van € 399 tot € 900 komt uit een vergelijking van tien aanbieders die MJOP-maker maakte op 21 augustus 2026. MJOP-maker verkoopt zelf ook onderhoudsplannen, dus lees die vergelijking met dat in het achterhoofd. Het tarief van MJOP Beheer staat op hun eigen tarievenpagina. Wij keken daar op 25 december 2026.</p></div></section>
+
+<section class="deel"><h2>Wat is dat per appartement?</h2><div>
+<table class="cijfers"><thead><tr><th scope="col">Prijs van het plan</th><th scope="col">Per appartement</th><th scope="col">Per jaar, vijf jaar lang</th></tr></thead><tbody>
+<tr><th scope="row">€ 399</th><td>€ 99,75</td><td>€ 19,95</td></tr>
+<tr><th scope="row">€ 664</th><td>€ 166,00</td><td>€ 33,20</td></tr>
+<tr><th scope="row">€ 900</th><td>€ 225,00</td><td>€ 45,00</td></tr></tbody></table>
+<p>Dit geldt voor vier appartementen die evenveel betalen. Een plan mag voor de wet hooguit vijf jaar oud zijn, dus we delen de prijs door vijf jaar. Hoe kleiner de VvE, hoe zwaarder de rekening per eigenaar weegt. Bij twee appartementen betaalt u van hetzelfde bedrag elk de helft.</p></div></section>
+
+<section class="deel"><h2>Wat de prijs hoger of lager maakt</h2><div><p>Een bureau kijkt vooral naar het werk dat het heeft. Eén blok met een plat dak is sneller klaar dan een pand met een kap, een aanbouw en een schuur. Een inspectie ter plaatse kost uren. Zijn er oude tekeningen en rekeningen van eerder onderhoud, dan scheelt dat zoekwerk. Leg die dus klaar voordat u een offerte vraagt.</p></div></section>
+
+<section class="deel"><h2>Wat u voor het verschil krijgt</h2><div><p>Bij een bureau met inspectie komt er iemand langs. Die bekijkt het voegwerk, kijkt in de goot en beoordeelt het houtwerk. Een rekenhulp kan dat niet. Die rekent met de levensduur en met wat u zelf over de staat invult.</p><p>Is uw pand in orde en kent u de geschiedenis, dan kunt u veel zelf. Twijfelt u over de staat, dan is een inspectie het geld waard. U kunt het ook combineren: eerst zelf rekenen en daarna een bouwkundige naar de twijfelpunten laten kijken.</p></div></section>
+
+<section class="deel"><h2>Gaat u verduurzamen? Kijk eerst naar subsidie</h2><div>
+<p class="groot">Dan betaalt de overheid 75 procent van de factuur van een duurzaam onderhoudsplan.</p>
+<p>Dat kan als u binnen tien jaar minstens twee maatregelen wilt nemen, zoals dakisolatie en HR++ glas. De voorwaarden:</p>
+<ul class="maatlijst"><li>Het plan kijkt dertig jaar vooruit en is hooguit drie jaar oud.</li><li>In de VvE woont minstens één eigenaar zelf.</li><li>U vraagt het achteraf aan, in één keer voor alle onderzoeken.</li></ul>
+<p>Kies in dat geval een adviseur en geen rekenhulp. Alle voorwaarden staan bij de <a href="https://www.rvo.nl/subsidies-financiering/svve/verduurzamingsonderzoek" rel="noopener">Rijksdienst voor Ondernemend Nederland</a>.</p></div></section>
+
+<section class="deel"><h2>Waar u op let bij een offerte</h2><div><ul class="maatlijst ruim">
+<li><b>Is het bedrag inclusief btw?</b> Een VvE kan de btw meestal niet terugvragen. Reken dus met het hele bedrag.</li>
+<li><b>Komt er iemand kijken?</b> Vraag of de inspectie bij de prijs zit en of dak en goot van dichtbij worden bekeken.</li>
+<li><b>Hoeveel jaar kijkt het plan vooruit?</b> Tien jaar is het minimum van de wet. Dertig jaar laat ook het dak en het voegwerk zien.</li>
+<li><b>Krijgt u een bestand dat u zelf kunt aanpassen?</b> Een plan moet elke vijf jaar opnieuw. Met een Excel kunt u tussendoor zelf bijwerken.</li>
+<li><b>Wat kost een nieuwe versie?</b> Vraag dat vooraf.</li></ul></div></section>
+
+<section class="deel"><h2>Kost geen plan ook geld?</h2><div><p>Zonder geldig plan moet de VvE elk jaar minstens 0,5 procent van de herbouwwaarde sparen. Bij € 900.000 is dat € 4.500 per jaar. In <a href="/voorbeeld/">ons voorbeeld</a> met vier appartementen vraagt een plan {{vb.jaar}} per jaar. Dat verschil is geen winst: het geld blijft van de VvE. U hoeft het alleen niet nu al opzij te zetten. <a href="/reservefonds-berekenen/">Reken het uit voor uw eigen VvE</a>.</p></div></section>
+{{slot:Zie eerst het bedrag|Vul het adres in. Het bedrag is gratis en u hebt geen account nodig.}}
+</main>

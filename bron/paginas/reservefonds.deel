@@ -1,0 +1,38 @@
+{"pad":"/reservefonds-berekenen/","titel":"Reservefonds VvE berekenen: 0,5 procent of een onderhoudsplan | {{naam}}","omschrijving":"Reken uit hoeveel er elk jaar in het reservefonds van uw VvE moet. Vergelijk 0,5 procent van de herbouwwaarde met het bedrag uit uw onderhoudsplan."}
+---
+<main class="pagina">
+<header class="kop"><h1>Hoeveel moet er in het reservefonds van de VvE?</h1>
+<p class="antwoord">Zonder geldig onderhoudsplan elk jaar minstens 0,5 procent van de herbouwwaarde. Met een geldig plan spaart u wat het plan aangeeft.</p></header>
+
+<section class="deel"><h2>Reken het uit</h2><div>
+<form class="rekenblok" data-reservefonds id="reservefonds" novalidate>
+ <div class="velden drie">
+  <div class="veld"><label for="rf1">Herbouwwaarde</label><div class="veld-in"><span>€</span><input id="rf1" name="herbouw" inputmode="decimal" autocomplete="off" value="900.000"></div><small>Staat op de polis van de opstalverzekering</small></div>
+  <div class="veld"><label for="rf2">Aantal appartementen</label><div class="veld-in"><input id="rf2" name="app" inputmode="numeric" autocomplete="off" value="4"></div></div>
+  <div class="veld"><label for="rf3">Bedrag per jaar volgens uw plan</label><div class="veld-in"><span>€</span><input id="rf3" name="plan" inputmode="decimal" autocomplete="off"></div><small>Mag leeg blijven</small></div>
+ </div>
+ <output for="rf1 rf2 rf3" aria-live="polite"><table class="cijfers"><thead><tr><th scope="col">Route</th><th scope="col">Per jaar</th><th scope="col">Per appartement per maand</th></tr></thead><tbody><tr><th scope="row">0,5 procent van de herbouwwaarde</th><td>€&nbsp;4.500</td><td>€&nbsp;93,75</td></tr></tbody></table></output>
+</form>
+<p>Een voorbeeld: bij een herbouwwaarde van € 900.000 is 0,5 procent € 4.500 per jaar. Met vier appartementen is dat € 93,75 per maand per appartement.</p></div></section>
+
+<section class="deel"><h2>Vier voorbeelden van 0,5 procent</h2><div>
+<table class="cijfers"><thead><tr><th scope="col">Waarde</th><th scope="col">Per jaar</th><th scope="col">Aantal</th><th scope="col">Per maand, per appartement</th></tr></thead><tbody>
+<tr><th scope="row">€ 400.000</th><td>€ 2.000</td><td>2</td><td>€ 83,33</td></tr>
+<tr><th scope="row">€ 600.000</th><td>€ 3.000</td><td>3</td><td>€ 83,33</td></tr>
+<tr><th scope="row">€ 900.000</th><td>€ 4.500</td><td>4</td><td>€ 93,75</td></tr>
+<tr><th scope="row">€ 1.500.000</th><td>€ 7.500</td><td>6</td><td>€ 104,17</td></tr></tbody></table>
+<p>Waarde is de herbouwwaarde, aantal is het aantal appartementen. Hier betaalt iedereen evenveel. Gelden bij u breukdelen, dan betaalt een groter appartement meer en een kleiner appartement minder.</p></div></section>
+
+<section class="deel"><h2>Waar staat de herbouwwaarde?</h2><div><p>Op de polis van de opstalverzekering van de VvE. Het is het bedrag dat nodig is om het pand opnieuw te bouwen. Dat is iets anders dan de verkoopwaarde of de WOZ-waarde. Daar zit de grond in en bij de herbouwwaarde niet.</p><p>Hebt u geen gezamenlijke opstalverzekering? Regel die dan eerst. Vraag de verzekeraar daarna om de herbouwwaarde op papier. Is de polis al jaren oud, vraag dan of het bedrag nog klopt.</p></div></section>
+
+<section class="deel"><h2>Welke route is lager?</h2><div><p>Dat verschilt per pand. In <a href="/voorbeeld/">ons voorbeeld</a> met vier appartementen vraagt het onderhoudsplan {{vb.jaar}} per jaar en de route van 0,5 procent € 4.500. Het plan is daar dus een stuk lager.</p><p>Bij een pand met achterstand kan het andersom zijn. Moeten het dak en het voegwerk binnen een paar jaar worden gedaan, dan vraagt een plan meer. Dan is 0,5 procent wel genoeg voor de wet, maar niet voor de rekening van de dakdekker.</p></div></section>
+
+<section class="deel"><h2>Gelijk verdeeld is niet altijd genoeg</h2><div><p>Een plan verdeelt alle kosten gelijk over de jaren. Valt het grote werk vroeg, dan is de pot op dat moment nog niet vol. In ons voorbeeld komt de VvE in {{vb.tekortJaar}} {{vb.tekort}} tekort, terwijl het gemiddelde klopt.</p><p>Er zijn drie manieren om dat op te lossen: vanaf het begin iets meer inleggen, vooraf een extra storting afspreken of het werk spreiden als de staat dat toelaat. In het voorbeeld is {{vb.zonder}} per jaar genoeg om nooit tekort te komen.</p></div></section>
+
+<section class="deel"><h2>Hoe verdeelt u het bedrag?</h2><div><p>Kijk in de splitsingsakte. Daar staat of iedereen evenveel betaalt of dat de breukdelen gelden. Een breukdeel is het aandeel van een appartement in het hele pand. Heeft de begane grond 70 van de 250 delen, dan betaalt die eigenaar 28 procent.</p><p>Het geld hoort op een aparte rekening op naam van de VvE. Meer over de regels staat bij <a href="/onderhoudsplan-kleine-vve/">is een onderhoudsplan verplicht</a>. Een onderhoudsplan heet in de regels van veel VvE's een MJOP.</p></div></section>
+
+<section class="deel"><h2>Is de pot nu leeg?</h2><div><p>Dan hoeft u niet alles in één keer goed te maken. Zo begint u:</p><ol class="maatlijst"><li>Open een rekening op naam van de VvE, als die er nog niet is.</li><li>Kijk welk groot werk er in de komende vijf jaar aankomt.</li><li>Spreek een vast bedrag per maand af en laat iedereen het automatisch overmaken.</li><li>Is het eerste werk al dichtbij, spreek dan ook een eenmalige extra storting af.</li><li>Zet het besluit in de notulen en kijk er elk jaar samen naar.</li></ol><p>Komt er niets bijzonders tussendoor, dan groeit de pot vanzelf. Bij {{vb.jaar}} per jaar staat er na drie jaar zonder werk ruim € 5.000.</p></div></section>
+
+<section class="deel"><h2>Wat betaalt u uit het reservefonds?</h2><div><p>Groot onderhoud dat niet elk jaar terugkomt: een nieuw dak, voegwerk, buitenschilderwerk, een nieuwe goot. Gewone kosten, zoals de verzekering, stroom in de hal en het schoonmaken van de trap, horen in de jaarlijkse begroting. Houd die twee gescheiden, anders raakt de pot ongemerkt leeg.</p></div></section>
+{{slot:Wat zegt uw eigen pand?|Vul het adres in en zie het bedrag volgens een onderhoudsplan.}}
+</main>
