@@ -1,0 +1,7 @@
+{"vve":"Voorbeeld-VvE","adres":"Pand uit 1921 met vier appartementen","datum":"2026-12-25",
+ "maten":{"appartementen":4,"bouwjaar":1921},
+ "platdak":{"soort":"bitumen","laatst":2008},"schuindak":{"soort":"keramisch","staat":"redelijk"},
+ "goot":{"soort":"zink","regenpijpen":2,"laatst":2001},"gevel":{"baksteen":true,"openingen":0.25},"voegwerk":{"staat":"redelijk"},
+ "schilderwerk":{"samen":true,"laatst":2022},
+ "extra":[{"id":"trappenhuis","naam":"Trappenhuis schilderen","aan":true,"bedrag":1800,"jaar":2030,"elke":10}],
+ "geld":{"saldo":6000,"maand":"","herbouw":900000},"verdeling":{"soort":"gelijk"},"stap":"uitkomst"}

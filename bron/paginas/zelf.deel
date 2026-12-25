@@ -1,0 +1,31 @@
+{"pad":"/zelf-mjop-maken/","titel":"Zelf een MJOP maken voor de VvE, met gratis Excel | {{naam}}","omschrijving":"Zelf een onderhoudsplan maken kan. Gratis Excel met formules, zeven stappen, prijzen per vierkante meter met bron en vijf fouten die vaak voorkomen."}
+---
+<main class="pagina">
+<header class="kop"><h1>Zelf een onderhoudsplan maken in Excel</h1>
+<p class="antwoord">Ja, dat kan. U hebt nodig: de onderdelen, de hoeveelheden, een prijs per eenheid en het jaar van de volgende beurt. Hier is een gratis Excel die de rest uitrekent.</p>
+<div class="knoppenrij"><a class="knop" href="/voorbeeld/onderhoudsplan-voorbeeld.xlsx" download data-meet="voorbeeld-excel">Download de gratis Excel</a></div>
+<p>U hoeft geen e-mailadres achter te laten. De Excel is ingevuld met een voorbeeld: een pand uit 1921 met vier appartementen. Vervang de getallen door die van uw eigen VvE. Zoekt u op MJOP, dan is dit wat u zoekt.</p></header>
+
+<section class="deel"><h2>Zeven stappen</h2><div><ol class="maatlijst ruim">
+<li><b>Schrijf op wat van de VvE samen is.</b> Kijk in de splitsingsakte. Meestal zijn dat het dak, de gevel, de goten, het trappenhuis en de riolering.</li>
+<li><b>Meet of zoek de hoeveelheden.</b> Vierkante meters dak en gevel, meters goot, aantal appartementen. Ons adresveld onderaan haalt ze voor u op.</li>
+<li><b>Zet er een prijs per eenheid bij.</b> Gebruik de tabel hieronder of vraag een vakman om een prijs.</li>
+<li><b>Bepaal het jaar van de volgende beurt.</b> Tel de levensduur op bij het jaar van de laatste beurt. Een plat dak uit 2008 dat 25 jaar meegaat, is in 2033 aan de beurt.</li>
+<li><b>Vul in wat er nu in het reservefonds zit.</b> Dat staat op de eerste tab van de Excel.</li>
+<li><b>Pas de inleg aan tot de laagste stand niet onder nul komt.</b> De Excel rekent elk jaar voor u uit.</li>
+<li><b>Laat de vergadering het plan vaststellen.</b> Zonder dat besluit telt het plan niet voor de wet.</li></ol></div></section>
+
+<section class="deel"><h2>Wat er in de Excel staat</h2><div><ul class="maatlijst"><li>Samenvatting: totale kosten, inleg en de laagste stand</li><li>Onderdelen: hoeveelheid, prijs, eerste jaar en hoe vaak het terugkomt</li><li>Per jaar: kosten, inleg en stand, dertig jaar lang</li><li>Verdeling: het bedrag per appartement, ook met breukdelen</li><li>Bronnen: waar elke prijs vandaan komt</li></ul><p>Verandert u een prijs, een jaar of de inleg, dan rekent de rest mee.</p></div></section>
+
+<section class="vol"><h2>Prijzen om mee te rekenen</h2><p class="smal">Alle bedragen zijn inclusief btw. Laag en hoog zijn het laagste en het hoogste bedrag dat de bronnen noemen.</p>{{prijstabel}}</section>
+
+<section class="deel"><h2>Vijf fouten die vaak voorkomen</h2><div><ol class="maatlijst ruim">
+<li><b>Maar tien jaar vooruitkijken.</b> Een dak en voegwerk gaan langer mee. Die kosten komen dan als verrassing.</li>
+<li><b>De steiger vergeten.</b> Bij voegwerk aan een gevel van 60 m² kost die € 400 tot € 900 extra.</li>
+<li><b>Het trappenhuis en de riolering vergeten.</b> Ze zijn van iedereen samen en kosten dus ook samen geld.</li>
+<li><b>Geen besluit in de vergadering.</b> Een plan in een la telt niet mee. Het moet zijn vastgesteld.</li>
+<li><b>Het plan te oud laten worden.</b> Na vijf jaar is het niet meer geldig en geldt weer 0,5 procent van de herbouwwaarde.</li></ol></div></section>
+
+<section class="deel"><h2>Wanneer u beter een bouwkundige vraagt</h2><div><p>Een Excel ziet geen gebreken. Vraag een bouwkundige bij scheuren in de gevel, een verzakte vloer, houtrot, een lek waarvan u de oorzaak niet kent of mogelijk asbest. Doe dat ook als u jarenlang niets aan het pand hebt gedaan. Wat dat kost, leest u op <a href="/mjop-kosten/">de pagina over kosten</a>.</p><p>Wilt u flink verduurzamen, kijk dan eerst naar de subsidie op die pagina. Een plan van een adviseur kan dan goedkoop uitvallen.</p></div></section>
+{{slot:Liever niet meten? Vul het adres in.|Wij halen de vierkante meters op. Aan het eind krijgt u dezelfde Excel, met de getallen van uw eigen pand.}}
+</main>

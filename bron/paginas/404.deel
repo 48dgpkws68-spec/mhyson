@@ -1,0 +1,5 @@
+{"pad":"/404.html","titel":"Deze pagina is er niet | {{naam}}","omschrijving":"Deze pagina bestaat niet. Ga naar de rekenhulp voor kleine VvE's.","noindex":true}
+---
+<main class="pagina">
+<header class="kop"><h1>Deze pagina is er niet</h1><p class="antwoord">Misschien is het adres verkeerd getypt. Hieronder kunt u meteen verder met uw eigen pand.</p>{{adresveld}}<p><a href="/">Naar de voorpagina</a> of <a href="/voorbeeld/">bekijk het voorbeeld</a>.</p></header>
+</main>

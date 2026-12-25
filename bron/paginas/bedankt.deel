@@ -1,0 +1,9 @@
+{"pad":"/bedankt/","titel":"Uw plan staat klaar | {{naam}}","omschrijving":"Uw onderhoudsplan is besteld en staat klaar als pdf en Excel.","noindex":true,"fase":"verkoop","script":"bestellen"}
+---
+<main class="pagina">
+<header class="kop"><h1>Uw plan staat klaar</h1><p class="antwoord">De factuur komt per mail op naam van de VvE.</p>
+<div class="knoppenrij" id="klaar-knoppen" hidden><a class="knop" href="/plan/">Open het plan en bewaar als pdf</a><button type="button" class="knop licht" id="klaar-excel">Download als Excel</button></div>
+<p id="klaar-melding" role="status"></p>
+<p id="klaar-leeg" hidden>In deze browser staat geen besteld plan. Hebt u op een ander apparaat besteld, open de site dan daar. Lukt dat niet, mail dan naar <a href="mailto:{{mail}}">{{mail}}</a>.</p></header>
+<section class="deel"><h2>Zo gaat u verder</h2><div><ol class="maatlijst"><li>Bewaar beide bestanden op uw eigen computer.</li><li>Loop de maten en de jaren na met een andere eigenaar.</li><li>Zet het plan op de agenda van de vergadering en stuur de pdf mee.</li><li>Neem het besluit over in de notulen. Daarna telt het plan.</li></ol><p>Het plan blijft ook in deze browser staan. U kunt het dus later nog eens openen, zolang u uw antwoorden niet wist.</p></div></section>
+</main>

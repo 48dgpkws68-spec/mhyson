@@ -1,0 +1,42 @@
+{"pad":"/onderhoudsplan-kleine-vve/","titel":"Is een MJOP verplicht voor een kleine VvE? | {{naam}}","omschrijving":"Een onderhoudsplan is niet verplicht, sparen wel. Dit zijn de twee routes uit de wet, de eisen aan een geldig plan en wat er mogelijk verandert."}
+---
+<main class="pagina">
+<header class="kop"><h1>Is een onderhoudsplan verplicht voor een kleine VvE?</h1>
+<p class="antwoord">Een plan is niet verplicht, sparen wel. Zonder geldig plan moet uw VvE elk jaar minstens 0,5 procent van de herbouwwaarde opzijzetten.</p>
+<p>Dat geldt voor elke VvE met woningen, ook als u maar met z'n tweeën bent. De regel staat in artikel 126 van boek 5 van het Burgerlijk Wetboek. Vakmensen noemen een onderhoudsplan een MJOP, een meerjarenonderhoudsplan.</p></header>
+
+<section class="deel"><h2>De twee routes</h2><div>
+<table class="kaartjes"><thead><tr><th scope="col">Vraag</th><th scope="col">Met een onderhoudsplan</th><th scope="col">Zonder plan</th></tr></thead><tbody>
+<tr><th scope="row">Wat vraagt de wet?</th><td data-kop="Met een onderhoudsplan">Sparen wat het plan aangeeft</td><td data-kop="Zonder plan">Elk jaar minstens 0,5 procent van de herbouwwaarde sparen</td></tr>
+<tr><th scope="row">Wat kost het bij een herbouwwaarde van € 900.000?</th><td data-kop="Met een onderhoudsplan">In ons voorbeeld {{vb.jaar}} per jaar</td><td data-kop="Zonder plan">€ 4.500 per jaar</td></tr>
+<tr><th scope="row">Wanneer is het handig?</th><td data-kop="Met een onderhoudsplan">Als u wilt weten welk werk eraan komt en in welk jaar</td><td data-kop="Zonder plan">Als u snel aan de regel wilt voldoen en het bedrag kunt missen</td></tr>
+<tr><th scope="row">Waar let u op?</th><td data-kop="Met een onderhoudsplan">Het plan moet geldig zijn en alle gezamenlijke delen bevatten</td><td data-kop="Zonder plan">Het bedrag zegt niets over de echte staat van uw dak of gevel</td></tr>
+</tbody></table>
+<p>Uw splitsingsakte of reglement kan meer vragen dan de wet. Lees die dus na voordat u kiest.</p></div></section>
+
+<section class="deel"><h2>Wanneer is een plan geldig?</h2><div>
+<p>Een plan telt mee als het aan deze eisen voldoet:</p>
+<ol class="maatlijst"><li>Het is hooguit vijf jaar oud.</li><li>Het kijkt minstens tien jaar vooruit.</li><li>Alle geplande werkzaamheden staan erin, met een berekening van de kosten.</li><li>De kosten zijn gelijk verdeeld over de jaren.</li><li>De vergadering van eigenaars heeft het vastgesteld.</li></ol>
+<p>Dat laatste is makkelijk te vergeten. Zet het plan op de agenda, stem erover en schrijf het besluit in de notulen. Een tekst die u kunt overnemen staat in <a href="/voorbeeld/">ons voorbeeld</a>.</p>
+<p>U hoeft er geen bureau voor in te huren. In de toelichting bij de wet staat dat het bestuur of de leden het plan zelf mogen opstellen. Er is één uitzondering: legt de gemeente het plan op, dan moet een deskundige het maken.</p></div></section>
+
+<section class="deel"><h2>Waar het geld staat</h2><div>
+<p>Het spaargeld hoort op een aparte rekening op naam van de VvE. Dus niet op de rekening van een van de eigenaars, ook niet als u elkaar goed kent. Daarvan afwijken kan alleen bij reglement, met minstens vier vijfde van alle stemmen of met een bankgarantie van de eigenaar.</p>
+<p>Het geld is van de VvE. Verkoopt iemand zijn appartement, dan blijft zijn deel in de pot. De koper neemt het over.</p></div></section>
+
+<section class="deel"><h2>Wat er mogelijk verandert</h2><div>
+<p>In juli 2026 kwam er een wetsvoorstel dat meer vraagt van een onderhoudsplan. Nieuwe plannen zouden dertig jaar moeten beslaan en ook moeten kijken naar verduurzaming. Reageren kon tot en met 20 september 2026.</p>
+<p>Het voorstel is nog geen wet. In de tekst staat dat de nieuwe eisen alleen gelden voor plannen die na de invoering zijn vastgesteld. Een plan dat u nu vaststelt, blijft dus gewoon meetellen tot het vijf jaar oud is.</p>
+<p>Toch is dertig jaar nu al verstandig. Een plat dak gaat ongeveer 25 jaar mee en voegwerk 35 jaar. In een plan van tien jaar ziet u die kosten vaak niet.</p></div></section>
+
+<section class="deel"><h2>Wat als u niets regelt?</h2><div>
+<p>Dan merkt u het op drie momenten. Er gaat iets stuk en iedereen moet ineens bijbetalen. Iemand verkoopt en de notaris vraagt hoeveel er in het reservefonds zit. Of de gemeente legt een onderhoudsplan op. Dat kan als u geen plan hebt en de leefbaarheid in uw buurt volgens de gemeente onder druk staat.</p>
+<p>Begin daarom ook als de pot nu leeg is. De vergadering kan vandaag een bedrag afspreken en dat volgend jaar bijstellen. Leg het besluit vast in de notulen, ook als u maar met twee eigenaars bent.</p></div></section>
+
+<section class="deel"><h2>U bent niet de enige</h2><div>
+<div class="cijferrij"><p><b data-optellen>53</b><span>procent van de bijna 150.000 VvE's heeft hooguit twee eigenaars (CBS, 3 december 2026)</span></p><p><b data-optellen>4</b><span>op de tien onderhoudsplannen keek bij een onderzoek uit 2024 geen tien jaar vooruit</span></p></div>
+<p>De meeste VvE's zijn dus klein. Het regelwerk komt dan al snel bij één eigenaar terecht. Begin daarom simpel: weet wat er komt, spreek een bedrag af en kijk er elk jaar samen naar.</p></div></section>
+
+<section class="deel"><h2>Zo pakt u het aan</h2><div><ol class="maatlijst"><li>Zoek de herbouwwaarde op. Die staat op de polis van de opstalverzekering.</li><li>Reken 0,5 procent uit met <a href="/reservefonds-berekenen/">de rekenhulp voor het reservefonds</a>.</li><li>Vul hieronder het adres in en bekijk wat uw pand volgens een plan nodig heeft.</li><li>Kies samen een route en leg het besluit vast.</li></ol></div></section>
+{{slot:Wat heeft uw pand nodig?|Vul het adres in en vergelijk beide routes voor uw eigen VvE.}}
+</main>
